@@ -1,16 +1,31 @@
-## Hi there 👋
+# 👋 Olá, eu sou a Patrícia
 
-<!--
-**patyid/patyid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Engenheira de Dados com mais de 15 anos de experiência, atualmente focada em IA Generativa e construção de AI Agents.
 
-Here are some ideas to get you started:
+## 🚀 Sobre mim
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tenho uma base sólida em engenharia de dados e venho aprofundando meus estudos em LLMs, desenvolvendo projetos práticos que conectam dados com inteligência artificial.
+
+## 🤖 O que estou construindo
+
+- AI Agents com LangChain  
+- RAG (Retrieval-Augmented Generation)  
+- Geração de SQL com LLM  
+- Integração de LLMs com dados (DuckDB, Parquet)  
+- Deploy em AWS com Terraform  
+
+## 🔥 Projetos em destaque
+
+### 🤖 AI Agent com RAG
+Agente que responde perguntas com base em documentos PDF utilizando embeddings e busca vetorial.
+
+### 🧠 SQL Agent com LLM (DuckDB)
+Agente que transforma linguagem natural em SQL e realiza consultas automaticamente.
+
+## 🛠️ Stack
+
+Python • LangChain • DuckDB • FAISS • AWS • Terraform • Streamlit • Ollama
+
+## 📫 Contato
+
+- LinkedIn: www.linkedin.com/in/patricia-cafundo-7b50505
